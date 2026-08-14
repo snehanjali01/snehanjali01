@@ -15,11 +15,11 @@ I build backend systems and REST APIs using Java, Spring Boot, and microservices
 
 <h3 align="left">Skills:</h3>
 
-Programming: Java, Spring Boot, Microservices
+Frameworks & Programming: Java, Spring Boot, Microservices, Flutter, React
 
-Database: SQL, NoSQL
+Database: SQL, NoSQL , PostgreSQL
 
-Industry Knowledge: Agile Methodologies, SDLC, Git and GitHub, JUnit
+Industry Knowledge: Agile Methodologies, SDLC, Git and GitHub
 
 Tools: Postman, Maven, MySQL, MongoDB, Swagger UI
 
