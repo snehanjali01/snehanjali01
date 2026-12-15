@@ -3,15 +3,21 @@
 
 🎓 ECE Graduate (2025) | 💻 Java Backend Developer
 
-I build backend systems and REST APIs using Java, Spring Boot, and microservices. I'm improving my frontend and system-design skills and enjoy building reliable, well-tested services.
+Java backend developer working on a production ERP at a startup (Spring Boot, PostgreSQL, React). I enjoy building secure, well-tested services.
 
-🔭 Currently building: backend projects using Java, Spring Boot, and Microservices
+🔭 Currently building: an AI assistant for my HRMS using the Gemini API
 
 💬 Ask me about: Java, Spring Boot, REST APIs, SQL/NoSQL
 
 📫 How to reach me: sr9733988@gmail.com
 
 🔗 GitHub: https://github.com/snehanjali01
+
+<h3 align="left">Projects:</h3>
+
+- **[HRMS](https://github.com/snehanjali01/hrms-project)** ([live demo](https://hrms-web-u0fv.onrender.com)): employees, attendance, leave and payroll with JWT security, role-based access, Liquibase, Testcontainers tests, GitHub Actions CI, Docker, deployed on Render.
+- **[HR Agent](https://github.com/snehanjali01/hr-agent)**: Python AI assistant that answers HR questions by calling the HRMS API (Gemini function calling).
+- **[Ecommerce](https://github.com/snehanjali01/Ecommerce)**: Spring Boot microservices with a Flutter app and Razorpay payments.
 
 <h3 align="left">Skills:</h3>
 
